@@ -1,5 +1,11 @@
 # Oppdrag LLM Calculator
 
+<p align="center"><a href="https://foroppdrag.github.io/oppdrag-llm-calculator/"><img src="https://raw.githubusercontent.com/ForOppdrag/ForOppdrag/main/assets/llm.svg" width="100%" alt="Oppdrag LLM Calculator"></a></p>
+
+<p align="center"><a href="https://foroppdrag.github.io/oppdrag-llm-calculator/"><img src="https://img.shields.io/badge/Launch-LLM_Calculator-C16A3E?style=for-the-badge" alt="Launch LLM Calculator"></a></p>
+
+<p align="center"><a href="SCIENCE.md">Scientific methodology</a> · <a href="LICENSE">License</a> · <a href="https://github.com/ForOppdrag/oppdrag-llm-calculator/actions">CI status</a> · <a href="https://github.com/ForOppdrag">Oppdrag Open Source Lab</a></p>
+
 Free, dependency-free GPU memory estimator for local LLM inference. Built by [Oppdrag.tech](https://oppdrag.tech/). French and English interface; no telemetry or backend.
 
 ## Run locally
@@ -27,4 +33,3 @@ See [scientific methodology and references](SCIENCE.md). Extended mixed-precisio
 
 ## v0.2.1 interface
 Brand palette from https://github.com/ForOppdrag/oppdrag-brand-assets (README). Local CSS tokens; text-only wordmark, no proprietary logo bundled. Responsive grouped inputs, memory distribution, reset and JSON export. Scientific engine unchanged from v0.2.0. No external fonts or network calls required for calculation.
-[![Launch Calculator](https://img.shields.io/badge/Launch-LLM_Calculator-C16A3E?style=for-the-badge&logo=github&logoColor=white)](https://foroppdrag.github.io/oppdrag-llm-calculator/)
