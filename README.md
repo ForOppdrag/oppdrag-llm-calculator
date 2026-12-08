@@ -27,3 +27,4 @@ See [scientific methodology and references](SCIENCE.md). Extended mixed-precisio
 
 ## v0.2.1 interface
 Brand palette from https://github.com/ForOppdrag/oppdrag-brand-assets (README). Local CSS tokens; text-only wordmark, no proprietary logo bundled. Responsive grouped inputs, memory distribution, reset and JSON export. Scientific engine unchanged from v0.2.0. No external fonts or network calls required for calculation.
+[![Launch Calculator](https://img.shields.io/badge/Launch-LLM_Calculator-C16A3E?style=for-the-badge&logo=github&logoColor=white)](https://foroppdrag.github.io/oppdrag-llm-calculator/)
