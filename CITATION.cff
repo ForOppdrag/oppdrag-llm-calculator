@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Oppdrag LLM Calculator"
+type: software
+authors:
+  - name: "Oppdrag.tech"
+version: "0.2.1"
+license: Apache-2.0
+repository-code: "https://github.com/ForOppdrag/oppdrag-llm-calculator"
+url: "https://foroppdrag.github.io/oppdrag-llm-calculator/"
