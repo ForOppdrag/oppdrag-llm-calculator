@@ -1,5 +1,9 @@
 # Oppdrag LLM Calculator
 
+[![OpenSSF Best Practices](https://www.bestpractices.dev/projects/17866/badge)](https://www.bestpractices.dev/projects/17866)
+
+OpenSSF Best Practices Passing badge achieved on 2026-12-09 through project self-assessment. This badge is not an independent security audit or a guarantee of vulnerability-free software.
+
 <p align="center"><a href="https://foroppdrag.github.io/oppdrag-llm-calculator/"><img src="https://raw.githubusercontent.com/ForOppdrag/ForOppdrag/main/assets/llm.svg" width="100%" alt="Oppdrag LLM Calculator"></a></p>
 
 <p align="center"><a href="https://foroppdrag.github.io/oppdrag-llm-calculator/"><img src="https://img.shields.io/badge/Launch-LLM_Calculator-C16A3E?style=for-the-badge" alt="Launch LLM Calculator"></a></p>
