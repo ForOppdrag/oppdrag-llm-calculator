@@ -1,0 +1,5 @@
+# Architecture and trust boundaries
+
+The static site consists of index.html (entry and form), src/ui.mjs (browser input, rendering and local JSON export), src/calculator.mjs (pure numerical model), and local CSS. No application server, user accounts, telemetry, database or external inference calls are required. The user supplies configuration, the UI parses it, the engine validates it and returns numerical estimates, and the UI presents results. Export is initiated by the user. Scientific assumptions and exclusions are described in SCIENCE.md and input/output contracts in docs/INTERFACE.md.
+
+Trust boundaries: browser inputs to engine; source and dependencies to CI; verified build to Pages; HTTPS distribution to browser. GitHub-hosted infrastructure and browser implementation are external dependencies. Development tools are locked with npm ci; no npm runtime dependency is delivered. OSRS requires badge verification, tests, scanning and commit-bound release evidence. Estimates are not empirical measurements or purchasing guarantees.

@@ -40,3 +40,7 @@ See [scientific methodology and references](SCIENCE.md). Extended mixed-precisio
 
 ## v0.2.1 interface
 Brand palette from https://github.com/ForOppdrag/oppdrag-brand-assets (README). Local CSS tokens; text-only wordmark, no proprietary logo bundled. Responsive grouped inputs, memory distribution, reset and JSON export. Scientific engine unchanged from v0.2.0. No external fonts or network calls required for calculation.
+
+## Governance and assurance
+
+[Governance](GOVERNANCE.md) · [Code of conduct](CODE_OF_CONDUCT.md) · [Architecture](docs/ARCHITECTURE.md) · [Threat model and assurance case](docs/quality/THREAT-MODEL.md) · [Assessment gaps](docs/quality/SILVER-BASELINE-GAPS.md).
