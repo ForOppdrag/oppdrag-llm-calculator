@@ -19,7 +19,7 @@ jobs:
       - name: Static lint checks
         run: npm exec --yes --package=eslint@9.39.1 -- eslint --max-warnings 0 src tests
   browser:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
