@@ -4,7 +4,7 @@
 
 Report suspected vulnerabilities privately through the [Oppdrag.tech contact form](https://oppdrag.tech/contact). Request a secure channel before transmitting sensitive technical details; do not include credentials, personal data or exploit details in the initial message. Do not disclose unresolved vulnerabilities in public issues.
 
-Include the affected version, reproduction steps in a safe environment, impact and suggested mitigation if available. The project aims to acknowledge reports within 14 days; this is a target, not evidence of historical response times.
+Include the affected version, reproduction steps in a safe environment, impact and suggested mitigation if available. The maintainer commits to providing an initial response within 14 days of receipt. Reports in English and French are accepted. As of 2026-12-09, the maintainer reports no known vulnerability reports received to date; this does not establish historical response performance.
 
 ## Scope
 
