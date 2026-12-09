@@ -52,12 +52,29 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
         with:
           persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce
+        with:
+          node-version: '22'
+      - name: Generate CycloneDX inventories
+        run: |
+          npm ci --ignore-scripts
+          mkdir -p evidence
+          npm sbom --sbom-format=cyclonedx --omit=dev > evidence/runtime.cdx.json
+          npm sbom --sbom-format=cyclonedx > evidence/development.cdx.json
+          python3 scripts/verify_sbom.py evidence/runtime.cdx.json evidence/development.cdx.json
+          git rev-parse HEAD > evidence/commit.txt
       - name: Stage public application only
         run: |
           mkdir -p site
           cp index.html SCIENCE.md site/
           cp -r src site/
           touch site/.nojekyll
+          (cd site && find . -type f -print0 | sort -z | xargs -0 sha256sum) > evidence/pages-sha256.txt
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: osrs-sbom-${{ github.sha }}
+          path: evidence/
+          if-no-files-found: error
       - uses: actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa
         with:
           path: site

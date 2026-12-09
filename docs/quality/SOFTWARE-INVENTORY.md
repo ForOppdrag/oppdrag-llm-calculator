@@ -15,3 +15,7 @@ Scope: browser application source in the repository, not a generated SBOM of the
 | ossf/scorecard-action | Security assessment | Pinned commit |
 
 No third-party runtime package manifest was observed. This inventory does not enumerate transitive CI tooling or browser components. A machine-readable release SBOM must be tied to the exact release artifact and separately verified; do not claim one exists based on this document.
+
+## Automated release evidence
+
+The OSRS Pages workflow generates two CycloneDX JSON inventories using npm sbom: runtime npm dependencies (none expected) and installed development packages. Optional platform-specific dependencies may be absent from the installed inventory; package-lock.json remains the cross-platform dependency resolution record. Each deployment evidence artifact includes the exact commit and SHA-256 manifest of the staged site files. First successful workflow execution is required before claiming that evidence exists. These inventories do not enumerate the browser, runner OS, GitHub Actions internals or hosting infrastructure. The runtime SBOM describes the npm root component and dependency scope; the SHA-256 manifest separately identifies the delivered HTML, CSS and JavaScript files. The verifier checks basic structure and scope, not full CycloneDX schema conformance.
