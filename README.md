@@ -18,7 +18,7 @@ Requires Python 3 to serve static files (or any static HTTP server).
 ```sh
 python -m http.server 8000
 ```
-Open http://localhost:8000. Run tests with `node --test` (Node 22).
+Open http://localhost:8000. For development checks, use Node 22, run `npm ci --ignore-scripts`, then `npm test` and `npm run lint`. Browser tests: `npx --no-install playwright install chromium` then `npm run test:browser`. npm packages are development-only; the browser application remains dependency-free.
 
 ## Feedback and contributions
 Report non-security bugs and feature requests through [GitHub Issues](https://github.com/ForOppdrag/oppdrag-llm-calculator/issues). See [contribution requirements](CONTRIBUTING.md), [security reporting](SECURITY.md), [interface reference](docs/INTERFACE.md) and [changelog](CHANGELOG.md). English and French contributions are welcome.
