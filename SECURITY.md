@@ -11,3 +11,7 @@ Include the affected version, reproduction steps in a safe environment, impact a
 The maintained branch is main. This static browser-based calculator estimates GPU memory; it is not an empirically validated purchasing or capacity guarantee. Security fixes should be documented in release notes, including assigned CVEs when applicable.
 
 Public non-security bugs belong in GitHub Issues.
+
+## Remediation
+
+Triage reports and confirmed findings from static and dynamic analysis by severity and exploitability. Prioritize critical vulnerabilities immediately and fix them as rapidly as possible. Correct confirmed exploitable medium or higher severity issues in a timely manner, add regression tests where practical, and track remediation privately until disclosure is safe. Review findings before publication under docs/RELEASING.md.

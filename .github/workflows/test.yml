@@ -18,3 +18,16 @@ jobs:
       - run: node --check src/calculator.mjs && node --check src/ui.mjs
       - name: Static lint checks
         run: npm exec --yes --package=eslint@9.39.1 -- eslint --max-warnings 0 src tests
+  browser:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '22'
+      - run: npm install --no-save --package-lock=false --ignore-scripts @playwright/test@1.58.2
+      - run: npx --no-install playwright install --with-deps chromium
+      - run: npx --no-install playwright test
