@@ -16,6 +16,9 @@ python -m http.server 8000
 ```
 Open http://localhost:8000. Run tests with `node --test` (Node 22).
 
+## Feedback and contributions
+Report non-security bugs and feature requests through [GitHub Issues](https://github.com/ForOppdrag/oppdrag-llm-calculator/issues). See [contribution requirements](CONTRIBUTING.md), [security reporting](SECURITY.md), [interface reference](docs/INTERFACE.md) and [changelog](CHANGELOG.md). English and French contributions are welcome.
+
 ## Method
 See [scientific methodology](SCIENCE.md). The analytical engine includes mixed-precision weights, group metadata, logical and paged KV storage, local-window layers, user-specified activation and runtime allowances, and a reserve. GB = 10^9 bytes; GiB = 2^30 bytes. Capacity tiers are illustrative, not hardware compatibility recommendations. Default architecture is illustrative. MLA, hybrid architectures, tensor parallelism and CPU offload are outside scope. Validate against measured peak memory before purchasing hardware. No training estimate.
 
@@ -26,7 +29,7 @@ See [scientific methodology](SCIENCE.md). The analytical engine includes mixed-p
 - Separate indexable FR/EN pages and website integration
 
 ## License
-Apache-2.0 (proposed for this initial open-source release).
+Apache-2.0; see [LICENSE](LICENSE).
 
 ## Scientific Edition v0.2.0
 See [scientific methodology and references](SCIENCE.md). Extended mixed-precision weights, group metadata, GQA/MQA, paged KV, local-window layers, separate runtime assumptions and available-GPU headroom. No empirical validation yet. Defaults are illustrative. Run `node --test tests/*.test.mjs`.
