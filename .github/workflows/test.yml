@@ -16,3 +16,5 @@ jobs:
       - name: Tests and calculator coverage
         run: node --test --experimental-test-coverage --test-coverage-include=src/calculator.mjs
       - run: node --check src/calculator.mjs && node --check src/ui.mjs
+      - name: Static lint checks
+        run: npm exec --yes --package=eslint@9.39.1 -- eslint --max-warnings 0 src tests
