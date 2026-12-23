@@ -75,7 +75,7 @@ jobs:
           name: osrs-sbom-${{ github.sha }}
           path: evidence/
           if-no-files-found: error
-      - uses: actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa
+      - uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf
         with:
           path: site
   deploy:
